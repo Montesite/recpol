@@ -1,40 +1,496 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Recpol - Reciclagem de Polímeros | Gerenciamento de Resíduos Industriais</title>
-    <meta name="description" content="A Recpol é especializada no gerenciamento, transporte e comercialização de resíduos industriais, com foco na sustentabilidade e no cumprimento das normas ambientais vigentes." />
-    <meta name="keywords" content="reciclagem, polímeros, resíduos industriais, gestão ambiental, PA6, ABS, PA66 30% FV, PC preto, PP talco, PP fibra, PA reprocessado, PA industrial, PA industrializado, Sucata de PA, PC industrializado, PP talco industrializado, PP fibra industrializado, Destinação com MTR, Resíduo classe II, Sucata automotiva" />
-    <meta name="author" content="Recpol" />
-    <meta property="og:title" content="Recpol - Reciclagem de Polímeros" />
-    <meta property="og:description" content="Especializada no gerenciamento, transporte e comercialização de resíduos industriais com foco na sustentabilidade." />
-    <meta property="og:image" content="/lovable-uploads/29982f69-e139-482d-a25a-7ff76b3bbdf4.png" />
-    <meta property="og:url" content="https://recpol.ind.br/" />
-    <meta property="og:type" content="website" />
-    <link rel="icon" type="image/png" href="/lovable-uploads/29982f69-e139-482d-a25a-7ff76b3bbdf4.png" />
-    <link rel="canonical" href="https://recpol.ind.br/" />
-    <meta name="robots" content="index, follow" />
-    
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-D172LT502Y"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Recpol - Reciclagem de Polímeros | Gerenciamento de Resíduos Industriais</title>
+<meta name="description" content="A Recpol é especializada no gerenciamento, transporte e comercialização de resíduos industriais, com foco na sustentabilidade e no cumprimento das normas ambientais vigentes." />
+<meta name="keywords" content="reciclagem, polímeros, resíduos industriais, gestão ambiental, PA6, ABS, PA66 30% FV, PC preto, PP talco, PP fibra, PA reprocessado, PA industrial, PA industrializado, Sucata de PA, PC industrializado, PP talco industrializado, PP fibra industrializado, Destinação com MTR, Resíduo classe II, Sucata automotiva" />
+<meta name="author" content="Recpol" />
 
-      gtag('config', 'G-D172LT502Y');
-    </script>
-  </head>
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Recpol - Reciclagem de Polímeros" />
+<meta property="og:description" content="Especializada no gerenciamento, transporte e comercialização de resíduos industriais com foco na sustentabilidade." />
+<meta property="og:image" content="https://recpol.ind.br/images/logo-square.png" />
+<meta property="og:url" content="https://recpol.ind.br/" />
+<meta property="og:site_name" content="Recpol" />
 
-  <body>
-    <div id="root"></div>
-    <!-- Rodapé MonteSite - Atualização Automática -->
-    <div id="montesite-footer-badge"></div>
-    <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
-    <!-- IMPORTANT: DO NOT REMOVE THIS SCRIPT TAG OR THIS VERY COMMENT! -->
-    <script src="https://cdn.gpteng.co/gptengineer.js" type="module"></script>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<meta name="theme-color" content="#1D5A75" />
+<link rel="canonical" href="https://recpol.ind.br/" />
+<link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+<meta name="robots" content="index, follow" />
+<meta name="language" content="Portuguese" />
+<meta name="geo.region" content="BR-SP" />
+<meta name="geo.placename" content="Diadema" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="css/style.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Recpol Reciclagem de Polímeros",
+  "description": "Empresa especializada no gerenciamento, transporte e comercialização de resíduos industriais poliméricos, com foco em sustentabilidade e conformidade ambiental.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Marginal ao Córrego da Serraria, 209, Conceição",
+    "addressLocality": "Diadema",
+    "addressRegion": "SP",
+    "postalCode": "09980-390",
+    "addressCountry": "BR"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+55-11-94744-2886",
+    "contactType": "customer service",
+    "areaServed": "BR",
+    "availableLanguage": "Portuguese"
+  }
+}
+</script>
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D172LT502Y"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-D172LT502Y');
+</script>
+</head>
+<body>
+<div class="page-flex">
+
+<header class="site-header" role="banner">
+  <div class="section-container">
+    <a href="index.html" class="site-logo"><img src="images/logo.png" alt="Recpol - Reciclagem de Polímeros" /></a>
+    <nav class="desktop-nav" aria-label="Menu principal">
+      <a href="index.html">Home</a>
+      <a href="index.html#quem-somos">Quem Somos</a>
+      <a href="index.html#servicos">Serviços</a>
+      <a href="index.html#produtos">Produtos</a>
+      <a href="frota.html">Frota</a>
+      <a href="laboratorio.html">Laboratório</a>
+      <a href="index.html#contato">Contato</a>
+    </nav>
+    <button class="mobile-menu-btn" aria-label="Abrir menu" type="button">
+      <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-overlay"></div>
+<div class="mobile-panel">
+  <div class="mobile-panel-header">
+    <a href="index.html"><img src="images/logo-square.png" alt="Recpol - Reciclagem de Polímeros" /></a>
+    <button type="button" aria-label="Fechar menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  </div>
+  <nav class="mobile-nav" aria-label="Menu mobile">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#quem-somos">Quem Somos</a></li>
+      <li><a href="index.html#servicos">Serviços</a></li>
+      <li><a href="index.html#produtos">Produtos</a></li>
+      <li><a href="frota.html">Frota</a></li>
+      <li><a href="laboratorio.html">Laboratório</a></li>
+      <li><a href="index.html#contato">Contato</a></li>
+    </ul>
+    <div class="mobile-contact">
+      <p>Entre em contato conosco</p>
+      <a href="https://wa.me/5511947442886" target="_blank" rel="noopener noreferrer">
+        <svg style="width:1.1rem;height:1.1rem;margin-right:.5rem" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        (11) 94744-2886 (WhatsApp)
+      </a>
+    </div>
+  </nav>
+</div>
+
+<main>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1>Soluções em <span>Reciclagem</span> de Polímeros</h1>
+        <p class="hero-lead">Especialistas em gerenciamento, transporte e comercialização de resíduos industriais, com foco na sustentabilidade e no cumprimento das normas ambientais vigentes.</p>
+        <div class="hero-actions">
+          <a href="#servicos" class="btn-primary">Nossos Serviços
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#contato" class="btn-accent">Entre em Contato</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="num">15+</div><div class="label">Anos de Experiência</div></div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat"><div class="num">100%</div><div class="label">Sustentável</div></div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat"><div class="num">ISO</div><div class="label">14001</div></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="hero-media-inner">
+          <div class="hero-blob hero-blob-1"></div>
+          <div class="hero-blob hero-blob-2"></div>
+          <div class="hero-media-card">
+            <img src="images/logo-square.png" alt="Recpol - Reciclagem de Polímeros" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUEM SOMOS -->
+  <section id="quem-somos" class="section-white" aria-labelledby="about-heading">
+    <div class="section-container">
+      <div class="text-center-block">
+        <h2 id="about-heading" class="section-title">Quem Somos</h2>
+        <p class="section-subtitle">Conheça a Recpol e nossa missão com a sustentabilidade e o meio ambiente</p>
+      </div>
+
+      <div class="about-grid">
+        <div>
+          <video controls preload="metadata" playsinline muted webkit-playsinline="true" data-fallback="true">
+            <source src="images/about-video.mp4?v=2" type="video/mp4" />
+            <p class="fallback-note">Seu navegador não suporta a reprodução de vídeo.<br /><a href="images/about-video.mp4?v=2" target="_blank" rel="noopener noreferrer">Clique aqui para baixar o vídeo</a></p>
+          </video>
+        </div>
+
+        <div class="about-text">
+          <span class="about-tag">Nossa Política</span>
+          <h3>POLÍTICA DE QUALIDADE E MEIO AMBIENTE</h3>
+          <p>A RECPOL, empresa de reciclagem de polímeros, situada no Estado de São Paulo, com ampla atuação no mercado nacional, acredita que o compromisso com a Qualidade e Meio Ambiente leva à excelência em suas atividades, comprometendo-se a:</p>
+
+          <div class="policy-list">
+            <div class="policy-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <p>Satisfazer os clientes e partes interessadas, buscando soluções diferenciadas; <em>(manter os clientes satisfeitos)</em></p>
+            </div>
+            <div class="policy-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <p>Gerenciar nossas atividades e processos, buscando sempre a melhoria contínua; <em>(Qualidade da produção)</em></p>
+            </div>
+            <div class="policy-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <p>Atuar na preservação do meio ambiente e do seu principal aspecto ambiental, consumo de energia; <em>(Reduzir consumo de Energia elétrica e Água) / (Aumentar o tempo de vida útil dos aterros)</em></p>
+            </div>
+            <div class="policy-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <p>Prevenir a poluição e outros compromissos específicos; <em>(reduzir emissão de fumaça preta dos veículos)</em></p>
+            </div>
+            <div class="policy-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <p>Realizar nossas atividades em obediência à legislação e outros requisitos aplicáveis. <em>(atender aos requisitos legais e outros requisitos aplicáveis)</em></p>
+            </div>
+          </div>
+
+          <a href="#servicos" class="btn-primary">Conheça Nossos Serviços</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="section-gray" aria-labelledby="services-heading">
+    <div class="section-container">
+      <div class="text-center-block">
+        <h2 id="services-heading" class="section-title">Nossos Serviços</h2>
+        <p class="section-subtitle">Soluções completas para gestão de resíduos industriais com foco em sustentabilidade</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <img class="service-cetesb" src="images/logo-cetesb.png" alt="Logo CETESB" />
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5"/><path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12"/><path d="m14 16-3 3 3 3"/><path d="M8.293 13.596 7.196 9.5 3.1 10.598"/><path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.545.888l3.943 6.843"/><path d="m13.378 9.633 4.096 1.098 1.097-4.096"/></svg></div>
+          <h3>Gerenciamento de Resíduos</h3>
+          <p>Planejamento e gestão, classificação e caracterização, mão de obra especializada, coleta seletiva, locação de equipamentos. Relatórios e certificados de destinação de resíduos direto da CETESB enviados para o cliente.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14v10"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></div>
+          <h3>Coleta e Transporte</h3>
+          <p>Realiza a coleta e transporte de resíduos de acordo com as normas de segurança ISO14001, utilizando transporte próprio.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h8.5"/><path d="M14 2v6h6"/><path d="m14 2 6 6"/><circle cx="17.5" cy="17.5" r="2.5"/><path d="m20.27 19.27 1.73 1.73"/></svg></div>
+          <h3>Classificação e Caracterização</h3>
+          <p>Identificação e classificação dos resíduos conforme normas ABNT e legislação ambiental vigente.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg></div>
+          <h3>Logística Interna e Externa</h3>
+          <p>Gestão completa do fluxo de materiais dentro e fora das instalações do cliente, otimizando processos.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg></div>
+          <h3>Mão de Obra Especializada</h3>
+          <p>Equipe técnica qualificada para manejo, triagem e separação de resíduos industriais.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="2" y1="12" y2="12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/><line x1="6" x2="6.01" y1="16" y2="16"/><line x1="10" x2="10.01" y1="16" y2="16"/></svg></div>
+          <h3>Frotas e Equipamentos</h3>
+          <p>Frota própria e equipamentos modernos destinados à coleta, triagem e transporte de resíduos.</p>
+        </div>
+      </div>
+
+      <div class="services-actions">
+        <a href="#contato" class="btn-primary">Solicite um Orçamento</a>
+        <a href="laboratorio.html" class="btn-secondary">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></svg>
+          Conheça Nosso Laboratório
+        </a>
+        <a href="frota.html" class="btn-accent">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14v10"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+          Conheça Nossa Frota
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESSO NYLON -->
+  <section class="section-white" style="background:linear-gradient(90deg, hsl(199 60% 29% / .05), hsl(193 40% 52% / .05))" aria-labelledby="nylon-heading">
+    <div class="section-container">
+      <div class="text-center-block">
+        <h2 id="nylon-heading" class="section-title">Processo de Reciclagem de Nylon</h2>
+        <p class="section-subtitle">Conheça nosso processo especializado de reciclagem de materiais poliméricos</p>
+      </div>
+
+      <div class="carousel">
+        <div class="carousel-track-wrap">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <img src="images/nylon-1.jpeg" alt="Nylon 1 - Processo de reciclagem" />
+              <span class="carousel-caption">1 / 4</span>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/nylon-2.jpeg" alt="Nylon 2 - Material processado" />
+              <span class="carousel-caption">2 / 4</span>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/nylon-3.jpeg" alt="Nylon 3 - Produto final" />
+              <span class="carousel-caption">3 / 4</span>
+            </div>
+            <div class="carousel-slide">
+              <img src="images/nylon-4.jpeg" alt="Nylon 4 - Aplicação industrial" />
+              <span class="carousel-caption">4 / 4</span>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-nav prev" type="button" aria-label="Slide anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button class="carousel-nav next" type="button" aria-label="Próximo slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+        <div class="carousel-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section id="produtos" class="section-white" aria-labelledby="products-heading">
+    <div class="section-container">
+      <div class="text-center-block">
+        <h2 id="products-heading" class="section-title">Nossos Produtos</h2>
+        <p class="section-subtitle">Oferecemos diversos tipos de polímeros reciclados para as mais variadas aplicações industriais</p>
+      </div>
+
+      <div class="products-grid">
+        <div class="product-card">
+          <a href="produto-pa6-liso.html">
+            <div class="product-card-img"><img src="images/produto-pa6-liso.jpeg" alt="PA 6 Liso" loading="lazy" /></div>
+          </a>
+          <div class="product-card-body">
+            <h3>PA 6 Liso</h3>
+            <p>Poliamida 6 sem carga, utilizada em diversas aplicações industriais.</p>
+            <div class="product-card-actions">
+              <a href="#contato" class="link-info">Solicitar informações</a>
+              <a href="produto-pa6-liso.html" class="btn-outline">Saiba mais</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <a href="produto-pa66-fv30.html">
+            <div class="product-card-img"><img src="images/produto-pa66-fv30.jpeg" alt="PA6.6 com 30% FV" loading="lazy" /></div>
+          </a>
+          <div class="product-card-body">
+            <h3>PA6.6 com 30% FV</h3>
+            <p>Poliamida 6.6 reforçada com 30% de fibra de vidro, proporcionando maior resistência mecânica.</p>
+            <div class="product-card-actions">
+              <a href="#contato" class="link-info">Solicitar informações</a>
+              <a href="produto-pa66-fv30.html" class="btn-outline">Saiba mais</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <a href="produto-santoprene.html">
+            <div class="product-card-img"><img src="images/produto-santoprene.jpg" alt="Santoprene (TPV)" loading="lazy" /></div>
+          </a>
+          <div class="product-card-body">
+            <h3>Santoprene (TPV)</h3>
+            <p>Termoplástico vulcanizado, combina as propriedades da borracha com a processabilidade dos termoplásticos.</p>
+            <div class="product-card-actions">
+              <a href="#contato" class="link-info">Solicitar informações</a>
+              <a href="produto-santoprene.html" class="btn-outline">Saiba mais</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <a href="produto-abs.html">
+            <div class="product-card-img"><img src="images/produto-abs.jpg" alt="ABS" loading="lazy" /></div>
+          </a>
+          <div class="product-card-body">
+            <h3>ABS</h3>
+            <p>Acrilonitrila Butadieno Estireno, conhecido por sua resistência e rigidez.</p>
+            <div class="product-card-actions">
+              <a href="#contato" class="link-info">Solicitar informações</a>
+              <a href="produto-abs.html" class="btn-outline">Saiba mais</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <a href="produto-pp-talco.html">
+            <div class="product-card-img"><img src="images/produto-pp-1.png" alt="PP" loading="lazy" /></div>
+          </a>
+          <div class="product-card-body">
+            <h3>PP</h3>
+            <p>Polipropileno reforçado com talco, proporcionando maior rigidez e estabilidade dimensional.</p>
+            <div class="product-card-actions">
+              <a href="#contato" class="link-info">Solicitar informações</a>
+              <a href="produto-pp-talco.html" class="btn-outline">Saiba mais</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="products-video">
+        <h3 class="products-video-title">Conheça nossos materiais em detalhes</h3>
+        <div class="products-video-grid">
+          <video controls preload="metadata" playsinline muted webkit-playsinline="true" data-fallback="true">
+            <source src="images/produtos-video.mp4" type="video/mp4" />
+            <p class="fallback-note">Seu navegador não suporta a reprodução de vídeo.<br /><a href="images/produtos-video.mp4" target="_blank" rel="noopener noreferrer">Clique aqui para baixar o vídeo</a></p>
+          </video>
+          <video controls preload="metadata" playsinline muted webkit-playsinline="true" data-fallback="true">
+            <source src="images/produtos-video-2.mp4" type="video/mp4" />
+            <p class="fallback-note">Seu navegador não suporta a reprodução de vídeo.<br /><a href="images/produtos-video-2.mp4" target="_blank" rel="noopener noreferrer">Clique aqui para baixar o vídeo</a></p>
+          </video>
+        </div>
+      </div>
+
+      <div class="products-cta">
+        <h3>Precisa de um produto específico?</h3>
+        <p>Entre em contato conosco para conhecer nossa linha completa de polímeros reciclados ou para desenvolvermos uma solução personalizada para sua necessidade.</p>
+        <a href="#contato" class="btn-primary">Solicitar Informações</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="section-gray" aria-labelledby="contact-heading">
+    <div class="section-container">
+      <div class="text-center-block">
+        <h2 id="contact-heading" class="section-title">Entre em Contato</h2>
+        <p class="section-subtitle">Estamos prontos para atender suas necessidades e responder suas dúvidas</p>
+      </div>
+
+      <div class="contact-wrap">
+        <div class="contact-info-grid">
+          <div class="contact-card">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div><h4>Telefone</h4><p>(11) 94744-2886 (WhatsApp)</p></div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 6-8.97 6.48a2 2 0 0 1-2.06 0L2 6"/></svg></div>
+            <div><h4>E-mail</h4><p>edceia@recpol.ind.br</p></div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><h4>Endereço</h4><p>Av. Marginal ao Córrego da Serraria, 209<br />Conceição, Diadema - SP<br />CEP 09980-390</p></div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div><h4>Horário de Funcionamento</h4><p>Segunda a Sexta: 07:30 às 17:30</p></div>
+          </div>
+        </div>
+
+        <div class="contact-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.8879006386387!2d-46.609726!3d-23.6544!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce4308e824208d%3A0x4388cba8d1e09b82!2sAv.%20Marginal%20ao%20C%C3%B3rrego%20da%20Serraria%2C%20209%20-%20Concei%C3%A7%C3%A3o%2C%20Diadema%20-%20SP%2C%2009980-390!5e0!3m2!1spt-BR!2sbr!4v1619550000000!5m2!1spt-BR!2sbr" allowfullscreen="false" loading="lazy" title="Localização da Recpol"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="images/logo-square.png" alt="Recpol - Reciclagem de Polímeros" />
+      <p>Especializada no gerenciamento, transporte e comercialização de resíduos industriais, com foco na sustentabilidade e no cumprimento das normas ambientais vigentes.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/profile.php?id=61576933028534" target="_blank" rel="noopener noreferrer" aria-label="Facebook da Recpol"><img src="images/icon-facebook.png" alt="Facebook" /></a>
+        <a href="https://www.instagram.com/recpol_?igsh=MXQybXk2dm93NG92OQ==" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Recpol"><img src="images/icon-instagram.png" alt="Instagram" /></a>
+        <a href="https://www.linkedin.com/in/recpol-termoplaticos-9a2430369/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn da Recpol"><img src="images/icon-linkedin.png" alt="LinkedIn" /></a>
+      </div>
+    </div>
+
+    <div>
+      <h3>Links Rápidos</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#quem-somos">Quem Somos</a></li>
+        <li><a href="index.html#servicos">Serviços</a></li>
+        <li><a href="index.html#produtos">Produtos</a></li>
+        <li><a href="frota.html">Frota</a></li>
+        <li><a href="laboratorio.html">Laboratório</a></li>
+        <li><a href="index.html#contato">Contato</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Serviços</h3>
+      <ul>
+        <li><a href="index.html#servicos">Gerenciamento de Resíduos</a></li>
+        <li><a href="index.html#servicos">Coleta e Transporte</a></li>
+        <li><a href="index.html#servicos">Classificação e Caracterização</a></li>
+        <li><a href="index.html#servicos">Logística Interna e Externa</a></li>
+        <li><a href="index.html#servicos">Frotas e Equipamentos</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Contato</h3>
+      <ul class="footer-contact">
+        <li><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span>(11) 94744-2886 (WhatsApp)</span></li>
+        <li><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 6-8.97 6.48a2 2 0 0 1-2.06 0L2 6"/></svg></span><span>edceia@recpol.ind.br</span></li>
+        <li><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><span>Av. Marginal ao Córrego da Serraria, 209<br />Conceição, Diadema - SP</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="footer-year">2026</span> Recpol - Reciclagem de Polímeros. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/5511947442886" target="_blank" rel="noopener noreferrer" class="whatsapp-float js-whatsapp" data-message="" aria-label="Fale conosco no WhatsApp">
+  <svg fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span>Fale conosco no WhatsApp</span>
+</a>
+
+</div>
+
+<!-- Rodapé MonteSite - Atualização Automática -->
+<div id="montesite-footer-badge"></div>
+<script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+<script src="js/script.js"></script>
+<script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>
+</body>
 </html>
